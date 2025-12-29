@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Example</title>
+    <link rel="stylesheet" type="text/css" href="styles.css">
+    <style>
+        h1 {
+            color: green;          
+            font-size: 28px;
+        }
+        p {
+            background-color: lightgray;
+            padding: 12px;
+        }
+    </style>
+</head>
+<body>
+    <h1 style="color: blue; text-decoration: underline;">
+        This is Inline CSS overriding Internal
+    </h1>
+
+    <p>This paragraph uses Internal CSS</p>
+
+    <p style="background-color: yellow; font-weight: bold;">
+        This paragraph uses Inline CSS overriding Internal
+    </p>
+
+    <div class="external-style">
+        This div is styled with External CSS
+    </div>
+</body>
+</html>

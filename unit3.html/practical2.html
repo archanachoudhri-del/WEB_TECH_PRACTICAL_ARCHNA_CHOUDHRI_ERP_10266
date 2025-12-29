@@ -1,0 +1,43 @@
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Conditional & Loop Demo</title>
+</head>
+<body>
+    <h2>Check the console for output</h2>
+
+    <script>
+        for (let i = 1; i <= 10; i++) {
+            if (i % 2 === 0) {
+                console.log(i + " is EVEN");
+            } else {
+                console.log(i + " is ODD");
+            }
+        }
+
+        let j = 1;
+        while (j <= 10) {
+            if (j < 5) {
+                console.log(j + " is less than 5");
+            } else if (j === 5) {
+                console.log(j + " is equal to 5");
+            } else {
+                console.log(j + " is greater than 5");
+            }
+            j++;
+        }
+
+        let k = 1;
+        do {
+            if (k % 3 === 0) {
+                console.log(k + " is divisible by 3");
+            } else {
+                console.log(k + " is NOT divisible by 3");
+            }
+            k++;
+        } while (k <= 10);
+    </script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>DOM Manipulation Demo</title>
+</head>
+<body>
+  <h1 id="title">Original Title</h1>
+  <p class="description">This is the original description.</p>
+  <div id="container"></div>
+
+  <script>
+    
+    const titleElement = document.getElementById("title");
+    titleElement.innerHTML = "Updated Title using getElementById()";
+
+     
+    const descriptionElement = document.querySelector(".description");
+    descriptionElement.innerHTML = "Updated description using querySelector()";
+
+    const containerElement = document.getElementById("container");
+    containerElement.innerHTML = "<p>New paragraph added dynamically!</p>";
+  </script>
+</body>
+</html>
